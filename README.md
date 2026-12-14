@@ -370,9 +370,9 @@ Conceptual architecture diagrams are provided for technical communication and ar
 
 ---
 
-# Catanz Technologies
+# Catanz Technologies 
 
-**Applied AI · Software Engineering · Intelligent Systems**
+**Built to Perform. Engineered with Purpose.**
 
 Developing intelligent software solutions that combine applied artificial intelligence, requirements-driven software engineering and real-world industry expertise to solve complex operational challenges.
 
