@@ -372,8 +372,6 @@ Conceptual architecture diagrams are provided for technical communication and ar
 
 # Catanz Technologies 
 
-**Built to Perform. Engineered with Purpose.**
-
 Developing intelligent software solutions that combine applied artificial intelligence, requirements-driven software engineering and real-world industry expertise to solve complex operational challenges.
 
-**Requirements. Architecture. Implementation. Verification.**
+**RBuilt to Perform. Engineered with Purpose..**
