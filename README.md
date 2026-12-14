@@ -374,4 +374,4 @@ Conceptual architecture diagrams are provided for technical communication and ar
 
 Developing intelligent software solutions that combine applied artificial intelligence, requirements-driven software engineering and real-world industry expertise to solve complex operational challenges.
 
-**RBuilt to Perform. Engineered with Purpose..**
+**Built to Perform. Engineered with Purpose..**
