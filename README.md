@@ -1,4 +1,7 @@
 
+![Catanz Technologies](company-banner.png)
+
+
 # Catanz Technologies
 
 ## Professional Engineering Portfolio
